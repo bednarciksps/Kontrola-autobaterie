@@ -24,5 +24,6 @@ public class HelloController {
 
     @FXML
     void onVypocti(ActionEvent event) {
-
+        lblVnitrniOdpor.setText("Zatím nic");
     }
+}

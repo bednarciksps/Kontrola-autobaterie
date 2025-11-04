@@ -1,9 +1,14 @@
 package cz.bednarciksps.kontrolaautobaterie;
 
+import javafx.event.ActionEvent;
 import javafx.fxml.FXML;
+import javafx.scene.control.Label;
 import javafx.scene.control.TextField;
 
 public class HelloController {
+
+    @FXML
+    private Label lblVnitrniOdpor;
 
     @FXML
     private TextField txtNapeti1;
@@ -17,4 +22,7 @@ public class HelloController {
     @FXML
     private TextField txtProud2;
 
-}
+    @FXML
+    void onVypocti(ActionEvent event) {
+
+    }
